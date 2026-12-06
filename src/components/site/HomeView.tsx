@@ -1,4 +1,3 @@
-import { LondonSky } from "@/components/site/LondonSky";
 import { MessageForm } from "@/components/site/MessageForm";
 import { Airliner, Plane } from "@/components/site/Plane";
 import { SkillRoll } from "@/components/site/SkillRoll";
@@ -125,7 +124,6 @@ export function HomeView() {
           <div className="relative">
           <div className="hero-grid pointer-events-none absolute inset-0 opacity-35" />
           <div className="hero-wash pointer-events-none absolute inset-0" />
-          <LondonSky />
           <div className="frame relative z-10 grid items-center gap-12 py-16 md:grid-cols-[1.15fr_.85fr] md:py-24">
             <div>
               <p className="text-sm font-semibold text-[var(--accent)]">Machine learning and software</p>
@@ -172,26 +170,24 @@ export function HomeView() {
                 })}
               </ul>
             </div>
-            <figure className="justify-self-center">
+            <div className="justify-self-center">
               <div className="relative h-72 w-72 sm:h-80 sm:w-80">
-                <div className="absolute -top-3 -right-3 h-full w-full rounded-full bg-[#d64532]/80" />
-                <span className="absolute -bottom-1 -left-1 z-10 grid h-12 w-12 place-items-center rounded-full bg-[var(--accent)] text-[#1a1408] shadow-lg">
+                <div className="absolute -top-3 -right-3 h-full w-full bg-[#d64532]/80" />
+                <span className="absolute -bottom-3 -left-3 z-10 grid h-12 w-12 place-items-center rounded-full bg-[var(--accent)] text-[#1a1408] shadow-lg">
                   <Plane className="h-7 w-7" />
                 </span>
-                <div className="absolute inset-0 overflow-hidden rounded-full border-4 border-[#0b1220]">
+                <div className="absolute inset-0 overflow-hidden border-4 border-[#0b1220]">
                   <Image
-                    src="/photos/sudhith-portrait.jpg"
+                    src="/photos/sudhith-square.jpg"
                     alt="Sudhith Mannuru"
                     fill
                     priority
-                    className="object-cover"
-                    style={{ objectPosition: "center 72%" }}
+                    className="object-cover object-center"
                     sizes="20rem"
                   />
                 </div>
               </div>
-              <figcaption className="mt-4 text-center text-sm text-[var(--muted)]">London</figcaption>
-            </figure>
+            </div>
           </div>
           </div>
           <FlightLane />

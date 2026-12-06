@@ -1,6 +1,6 @@
 "use client";
 
-import { siteConfig } from "@/data/site";
+import { sendContactMessage } from "@/lib/contact-client";
 import { FormEvent, useState } from "react";
 
 type Status = "idle" | "sending" | "sent" | "activation" | "error";
@@ -16,37 +16,15 @@ export function MessageForm() {
     setStatus("sending");
     setError("");
 
-    const body = new FormData();
-    body.append("name", String(data.get("name") ?? ""));
-    body.append("email", String(data.get("email") ?? ""));
-    body.append("message", String(data.get("message") ?? ""));
-    body.append("_subject", `Portfolio message from ${String(data.get("name") ?? "someone")}`);
-    body.append("_template", "table");
-    body.append("_captcha", "false");
-    body.append("_replyto", String(data.get("email") ?? ""));
-    const honey = String(data.get("website") ?? "");
-    if (honey) body.append("_honey", honey);
-
     try {
-      const response = await fetch(`https://formsubmit.co/ajax/${siteConfig.email}`, {
-        method: "POST",
-        headers: { Accept: "application/json" },
-        body,
+      const outcome = await sendContactMessage({
+        name: String(data.get("name") ?? ""),
+        email: String(data.get("email") ?? ""),
+        message: String(data.get("message") ?? ""),
+        website: String(data.get("website") ?? ""),
       });
-      const result = (await response.json().catch(() => null)) as {
-        success?: string | boolean;
-        message?: string;
-      } | null;
-      const text = `${result?.message ?? ""}`.toLowerCase();
-      if (text.includes("activation") || text.includes("activate")) {
-        setStatus("activation");
-        return;
-      }
-      if (!response.ok || result?.success === "false" || result?.success === false) {
-        throw new Error(result?.message || "The message could not be sent.");
-      }
-      setStatus("sent");
-      form.reset();
+      setStatus(outcome);
+      if (outcome === "sent") form.reset();
     } catch (err) {
       setStatus("error");
       setError(err instanceof Error ? err.message : "The message could not be sent.");
@@ -64,6 +42,8 @@ export function MessageForm() {
         <input
           name="name"
           required
+          maxLength={120}
+          autoComplete="name"
           className="mt-1 w-full rounded-2xl border border-[var(--line)] bg-[var(--paper)] px-3 py-3"
         />
       </label>
@@ -73,6 +53,8 @@ export function MessageForm() {
           name="email"
           type="email"
           required
+          maxLength={254}
+          autoComplete="email"
           className="mt-1 w-full rounded-2xl border border-[var(--line)] bg-[var(--paper)] px-3 py-3"
         />
       </label>
@@ -81,6 +63,8 @@ export function MessageForm() {
         <textarea
           name="message"
           required
+          minLength={8}
+          maxLength={4000}
           rows={5}
           className="mt-1 w-full rounded-2xl border border-[var(--line)] bg-[var(--paper)] px-3 py-3"
         />

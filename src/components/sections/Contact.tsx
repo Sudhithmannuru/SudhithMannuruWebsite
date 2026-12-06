@@ -2,59 +2,12 @@
 
 import { siteConfig, socialLinks } from "@/data/site";
 import { Reveal, SectionHeading } from "@/components/ui/Reveal";
+import { sendContactMessage } from "@/lib/contact-client";
 import { externalRel } from "@/lib/utils";
 import { Check, Copy } from "lucide-react";
 import { FormEvent, useState } from "react";
 
 type Status = "idle" | "sending" | "sent" | "activation" | "error";
-
-async function submitMessage(payload: {
-  name: string;
-  email: string;
-  message: string;
-  website: string;
-}) {
-  const body = new FormData();
-  body.append("name", payload.name);
-  body.append("email", payload.email);
-  body.append("message", payload.message);
-  body.append("_subject", `Portfolio message from ${payload.name}`);
-  body.append("_template", "table");
-  body.append("_captcha", "false");
-  body.append("_replyto", payload.email);
-  if (payload.website) body.append("_honey", payload.website);
-
-  const response = await fetch(
-    `https://formsubmit.co/ajax/${siteConfig.email}`,
-    {
-      method: "POST",
-      headers: { Accept: "application/json" },
-      body,
-    },
-  );
-
-  const result = (await response.json().catch(() => null)) as {
-    success?: string | boolean;
-    message?: string;
-  } | null;
-
-  const text = `${result?.message ?? ""}`.toLowerCase();
-  if (text.includes("activation") || text.includes("activate")) {
-    return "activation" as const;
-  }
-
-  if (
-    !response.ok ||
-    result?.success === "false" ||
-    result?.success === false
-  ) {
-    throw new Error(
-      result?.message || "The message could not be sent. Try emailing me directly.",
-    );
-  }
-
-  return "sent" as const;
-}
 
 export function Contact() {
   const [copied, setCopied] = useState(false);
@@ -79,7 +32,7 @@ export function Contact() {
     setError("");
 
     try {
-      const outcome = await submitMessage({
+      const outcome = await sendContactMessage({
         name: String(data.get("name") ?? ""),
         email: String(data.get("email") ?? ""),
         message: String(data.get("message") ?? ""),

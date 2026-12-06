@@ -19,6 +19,7 @@ const personJsonLd = {
   url: siteConfig.url,
   jobTitle: "Student",
   description: siteConfig.description,
+  image: `${siteConfig.url}/photos/sudhith-square.jpg`,
   sameAs: [
     "https://www.linkedin.com/in/sudhith-mannuru-173325243/",
     "https://www.instagram.com/sudhith1/",
@@ -54,11 +55,20 @@ export const metadata: Metadata = {
     title: siteConfig.title,
     description: siteConfig.description,
     siteName: siteConfig.name,
+    images: [
+      {
+        url: "/photos/sudhith-square.jpg",
+        width: 1024,
+        height: 1024,
+        alt: "Sudhith Mannuru",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: siteConfig.title,
     description: siteConfig.description,
+    images: ["/photos/sudhith-square.jpg"],
   },
   robots: {
     index: true,
@@ -68,8 +78,8 @@ export const metadata: Metadata = {
     google: "SEc1iRGgsKzMTIOBZjSBlcbZDRDHIFoQaBANx_HZPUo",
   },
   icons: {
-    icon: [{ url: "/favicon.png", type: "image/png", sizes: "64x64" }],
-    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
+    icon: [{ url: "/favicon.png?v=2", type: "image/png", sizes: "64x64" }],
+    apple: [{ url: "/apple-touch-icon.png?v=2", sizes: "180x180" }],
   },
 };
 
