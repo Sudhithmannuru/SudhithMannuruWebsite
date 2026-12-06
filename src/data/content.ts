@@ -132,40 +132,6 @@ export const projects = [
     imageFit: "contain",
     layout: "hackathon",
   },
-  {
-    id: "thinkneuro",
-    name: "ThinkNeuro",
-    kicker: "How drugs reach a circuit",
-    headline: "How do drugs impact neural systems?",
-    description:
-      "A ThinkNeuro poster. We read 100 papers on how drugs affect neural systems and charted the citations in R and Excel.",
-    note: "ThinkNeuro research poster.",
-    tags: ["Research", "Neuroscience"],
-    demo: "/research/thinkneuro.jpg",
-    linkLabel: "View poster",
-    image: "/research/thinkneuro.jpg",
-    imageAlt:
-      "ThinkNeuro research poster titled How do drugs impact neural systems, with Sudhith Mannuru listed among the authors.",
-    imageFit: "contain",
-    layout: "poster",
-  },
-  {
-    id: "georgia-science-fair",
-    name: "Georgia Science Fair",
-    kicker: "A genetics question",
-    headline: "Shared gene functions, traced through schizophrenia phenotypes.",
-    description:
-      "Poster with Mukund G. at the Georgia Science Fair in 2024. We compared mouse phenotype data with human gene associations for schizophrenia, across behavior, neurology, and growth.",
-    note: "Presented at the Georgia Science Fair in 2024.",
-    tags: ["Research", "Genetics"],
-    demo: "/research/georgia-science-fair.jpg",
-    linkLabel: "View poster",
-    image: "/research/georgia-science-fair.jpg",
-    imageAlt:
-      "Research poster titled Exploring Common Functions Associated with Genes: Unrevealing the Genetic Components of Schizophrenia, presented by Sudhith M. and Mukund G.",
-    imageFit: "contain",
-    layout: "poster",
-  },
 ] as const;
 
 export const awards = [

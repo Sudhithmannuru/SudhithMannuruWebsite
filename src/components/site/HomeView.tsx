@@ -12,19 +12,17 @@ const projectOrder = [
   "nomaetrust",
   "medmatch",
   "coachme2",
-  "georgia-science-fair",
-  "thinkneuro",
   "dreamhacks",
   "hearlearn",
   "vastegunehuiyaan",
 ] as const;
 
-const containIds = new Set(["nomaetrust", "medmatch", "hearlearn", "dreamhacks", "georgia-science-fair", "thinkneuro"]);
+const containIds = new Set(["nomaetrust", "medmatch", "hearlearn", "dreamhacks"]);
 
 const skills = [
   {
     title: "Machine learning",
-    line: "Claims, trials, and posters. NoMaeTrust and MedMatch are the ones I talk about first.",
+    line: "Claims and trials. NoMaeTrust and MedMatch are the ones I talk about first.",
     tone: "bg-[#1d3d73]",
   },
   {
@@ -215,7 +213,7 @@ export function HomeView() {
               ))}
             </div>
             <p className="mt-8 max-w-2xl leading-relaxed text-[var(--muted)]">
-              I started the Machine Learning Club at South Forsyth. DreamHacks, a free hackathon I co-founded, brought 127 students and got a write-up in Forsyth County News. The posters below are from ThinkNeuro and the 2024 Georgia Science Fair, with Mukund G.
+              I started the Machine Learning Club at South Forsyth. DreamHacks, a free hackathon I co-founded, brought 127 students and got a write-up in Forsyth County News.
             </p>
           </div>
         </section>

@@ -43,16 +43,6 @@ export const projectScenes = {
     tone: "sun",
     year: "2024",
   },
-  thinkneuro: {
-    code: "TN-009",
-    tone: "lagoon",
-    year: "2024",
-  },
-  "georgia-science-fair": {
-    code: "GS-010",
-    tone: "sky",
-    year: "2024",
-  },
 } as const;
 
 export type SceneTone = (typeof projectScenes)[keyof typeof projectScenes]["tone"];
@@ -77,17 +67,8 @@ export const regions = [
     ids: ["civitas", "hearlearn", "coachme2"],
   },
   {
-    id: "research",
-    index: "03",
-    name: "Research",
-    blurb: "Neuroscience and genetics, traced carefully.",
-    color: "#fff1b6",
-    count: "02",
-    ids: ["thinkneuro", "georgia-science-fair"],
-  },
-  {
     id: "community",
-    index: "04",
+    index: "03",
     name: "Community",
     blurb: "Hackathons, cohorts, and rooms opened for other students.",
     color: "#d9d3ff",
@@ -112,14 +93,6 @@ export const interests = [
     projectId: "anactortho",
     swatch: "#f49a54",
     mark: "lens",
-  },
-  {
-    id: "neuroscience",
-    title: "Computational neuroscience",
-    body: "How drugs and genes show up across neural systems, read from the literature.",
-    projectId: "thinkneuro",
-    swatch: "#a995e8",
-    mark: "node",
   },
   {
     id: "misinformation",
@@ -171,7 +144,7 @@ export const trail = [
   {
     n: "05",
     title: "Research",
-    body: "Posters, papers, and claims kept careful.",
+    body: "Papers and claims kept careful.",
   },
   {
     n: "06",

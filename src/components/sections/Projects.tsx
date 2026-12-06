@@ -13,7 +13,7 @@ export function Projects() {
           <h2 className="display text-[clamp(2.1rem,5vw,3rem)]">Projects</h2>
           <p className="mx-auto mt-4 max-w-[640px] text-[0.98rem] leading-[1.75] text-[var(--fg-muted)]">
             Things I built for rumor, trials, access, coaching, classrooms,
-            hearing, a hackathon, and two posters. Click a card to open it.
+            hearing, and a hackathon. Click a card to open it.
           </p>
         </Reveal>
       </div>

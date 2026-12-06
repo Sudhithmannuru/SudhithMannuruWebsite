@@ -10,7 +10,7 @@ export function Experience() {
         </h2>
         <p className="mt-4 max-w-2xl text-lg">{siteConfig.schoolLine}</p>
         <p className="mt-2 max-w-2xl text-lg text-[var(--muted)]">
-          I founded my school&apos;s Machine Learning Club, then kept building: research posters, a hackathon, and tools meant to be used.
+          I founded my school&apos;s Machine Learning Club, then kept building: a hackathon, and tools meant to be used.
         </p>
       </div>
     </section>
