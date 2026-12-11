@@ -124,16 +124,7 @@ export function HomeView() {
     <>
       <main id="main">
         <section className="relative overflow-hidden" aria-labelledby="intro-title">
-          <div className="relative">
-          <div className="gt-field pointer-events-none absolute inset-0" aria-hidden>
-            <div className="gt-lattice absolute inset-0" />
-            <div className="gt-sweep absolute inset-0" />
-            <span className="gt-mark">GT</span>
-            <span className="gt-block gt-block-a" />
-            <span className="gt-block gt-block-b" />
-            <span className="gt-block gt-block-c" />
-          </div>
-          <div className="frame relative z-10 grid items-center gap-12 py-16 md:grid-cols-[1.15fr_.85fr] md:py-24">
+          <div className="frame grid items-center gap-12 py-16 md:grid-cols-[1.15fr_.85fr] md:py-24">
             <div>
               <p className="text-sm font-semibold text-[var(--accent)]">Machine learning and software</p>
               <h1 id="intro-title" className="mt-3 text-5xl font-semibold tracking-tight text-white sm:text-6xl">
@@ -179,7 +170,7 @@ export function HomeView() {
                 })}
               </ul>
             </div>
-            <div className="justify-self-center">
+            <div className="relative justify-self-center">
               <div className="relative aspect-[3/4] w-64 sm:w-80">
                 <div className="absolute -top-3 -right-3 h-full w-full bg-[#B3A369]" />
                 <span className="absolute -bottom-3 -left-3 z-10 grid h-12 w-12 place-items-center rounded-full bg-[var(--accent)] text-[#1a1408] shadow-lg">
@@ -197,7 +188,6 @@ export function HomeView() {
                 </div>
               </div>
             </div>
-          </div>
           </div>
           <FlightLane />
         </section>

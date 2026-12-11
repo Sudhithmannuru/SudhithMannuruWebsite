@@ -74,128 +74,6 @@ body {
   animation: grid-pan 28s linear infinite;
 }
 
-.gt-field {
-  background:
-    radial-gradient(560px 460px at 74% 46%, rgba(179, 163, 105, 0.28), transparent 68%),
-    radial-gradient(420px 320px at 12% 88%, rgba(0, 48, 87, 0.55), transparent 70%),
-    linear-gradient(165deg, #061422 0%, #003057 46%, #0b1220 100%);
-}
-
-.gt-lattice {
-  background-image:
-    linear-gradient(to right, rgba(179, 163, 105, 0.2) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(179, 163, 105, 0.14) 1px, transparent 1px);
-  background-size: 72px 72px;
-  mask-image: radial-gradient(ellipse at 68% 50%, black 8%, transparent 70%);
-  animation: grid-pan 26s linear infinite;
-}
-
-.gt-sweep {
-  background: linear-gradient(115deg, transparent 28%, rgba(240, 195, 106, 0.2) 48%, transparent 66%);
-  background-size: 240% 100%;
-  animation: gt-sweep 12s ease-in-out infinite;
-}
-
-.gt-mark {
-  position: absolute;
-  left: 54%;
-  top: 48%;
-  translate: 0 -50%;
-  font-size: clamp(8rem, 22vw, 18rem);
-  font-weight: 700;
-  letter-spacing: -0.08em;
-  line-height: 0.8;
-  color: transparent;
-  background-image: linear-gradient(
-    105deg,
-    rgba(179, 163, 105, 0.12) 18%,
-    rgba(240, 195, 106, 0.78) 48%,
-    rgba(179, 163, 105, 0.12) 74%
-  );
-  background-size: 220% 100%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  animation: gt-shimmer 9s ease-in-out infinite;
-}
-
-.gt-block {
-  position: absolute;
-  background: #b3a369;
-  animation: gt-float 8s ease-in-out infinite;
-}
-
-.gt-block-a {
-  top: 18%;
-  left: 62%;
-  height: 14px;
-  width: 14px;
-}
-
-.gt-block-b {
-  left: 78%;
-  bottom: 16%;
-  height: 10px;
-  width: 10px;
-  animation-delay: -3.2s;
-}
-
-.gt-block-c {
-  top: 72%;
-  left: 56%;
-  height: 8px;
-  width: 8px;
-  animation-delay: -5s;
-  opacity: 0.7;
-}
-
-@keyframes gt-sweep {
-  0%,
-  100% {
-    background-position: 0% 50%;
-  }
-  50% {
-    background-position: 100% 50%;
-  }
-}
-
-@keyframes gt-shimmer {
-  0%,
-  100% {
-    background-position: 0% 50%;
-  }
-  50% {
-    background-position: 100% 50%;
-  }
-}
-
-@keyframes gt-float {
-  0%,
-  100% {
-    transform: translate3d(0, 0, 0);
-    opacity: 0.45;
-  }
-  50% {
-    transform: translate3d(10px, -16px, 0);
-    opacity: 1;
-  }
-}
-
-@media (max-width: 767px) {
-  .gt-mark {
-    left: auto;
-    right: -8%;
-    top: auto;
-    bottom: 0;
-    translate: none;
-    font-size: 7rem;
-    opacity: 0.35;
-  }
-
-  .gt-block {
-    display: none;
-  }
-}
-
 .skill-grid {
   background-color: var(--bg);
   background-image:
@@ -316,10 +194,6 @@ body {
 
   .hero-wash,
   .hero-grid,
-  .gt-lattice,
-  .gt-sweep,
-  .gt-mark,
-  .gt-block,
   .marquee,
   .flight-plane,
   .runway-light {

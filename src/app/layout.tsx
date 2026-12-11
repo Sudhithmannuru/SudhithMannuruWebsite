@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Outfit } from "next/font/google";
 import { AppProviders } from "@/components/providers/AppProviders";
 import { SkipLink } from "@/components/layout/SkipLink";
+import { FaviconMark } from "@/components/site/FaviconMark";
 import { Header } from "@/components/site/Header";
 import { siteConfig } from "@/data/site";
 import "./globals.css";
@@ -78,8 +79,8 @@ export const metadata: Metadata = {
     google: "SEc1iRGgsKzMTIOBZjSBlcbZDRDHIFoQaBANx_HZPUo",
   },
   icons: {
-    icon: [{ url: "/favicon.png?v=2", type: "image/png", sizes: "64x64" }],
-    apple: [{ url: "/apple-touch-icon.png?v=2", sizes: "180x180" }],
+    icon: [{ url: "/favicon.png?v=3", type: "image/png", sizes: "64x64" }],
+    apple: [{ url: "/apple-touch-icon.png?v=3", sizes: "180x180" }],
   },
 };
 
@@ -105,6 +106,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
         />
+        <FaviconMark />
         <AppProviders>
           <SkipLink />
           <Header />
