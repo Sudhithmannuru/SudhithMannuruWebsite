@@ -1,6 +1,7 @@
 import { MessageForm } from "@/components/site/MessageForm";
 import { Airliner, Plane } from "@/components/site/Plane";
 import { SkillRoll } from "@/components/site/SkillRoll";
+import { TravelGallery } from "@/components/site/TravelGallery";
 import { projects } from "@/data/content";
 import { siteConfig, socialLinks } from "@/data/site";
 import Image from "next/image";
@@ -11,17 +12,19 @@ const projectOrder = [
   "nomaetrust",
   "medmatch",
   "coachme2",
+  "georgia-science-fair",
+  "thinkneuro",
   "dreamhacks",
   "hearlearn",
   "vastegunehuiyaan",
 ] as const;
 
-const containIds = new Set(["nomaetrust", "medmatch", "hearlearn", "dreamhacks"]);
+const containIds = new Set(["nomaetrust", "medmatch", "hearlearn", "dreamhacks", "georgia-science-fair", "thinkneuro"]);
 
 const skills = [
   {
     title: "Machine learning",
-    line: "Claims and trials. NoMaeTrust and MedMatch are the ones I talk about first.",
+    line: "Claims, trials, and posters. NoMaeTrust and MedMatch are the ones I talk about first.",
     tone: "bg-[#1d3d73]",
   },
   {
@@ -122,8 +125,14 @@ export function HomeView() {
       <main id="main">
         <section className="relative overflow-hidden" aria-labelledby="intro-title">
           <div className="relative">
-          <div className="hero-grid pointer-events-none absolute inset-0 opacity-35" />
-          <div className="hero-wash pointer-events-none absolute inset-0" />
+          <div className="gt-field pointer-events-none absolute inset-0" aria-hidden>
+            <div className="gt-lattice absolute inset-0" />
+            <div className="gt-sweep absolute inset-0" />
+            <span className="gt-mark">GT</span>
+            <span className="gt-block gt-block-a" />
+            <span className="gt-block gt-block-b" />
+            <span className="gt-block gt-block-c" />
+          </div>
           <div className="frame relative z-10 grid items-center gap-12 py-16 md:grid-cols-[1.15fr_.85fr] md:py-24">
             <div>
               <p className="text-sm font-semibold text-[var(--accent)]">Machine learning and software</p>
@@ -131,7 +140,7 @@ export function HomeView() {
                 Sudhith Mannuru
               </h1>
               <p className="mt-5 max-w-xl text-lg leading-relaxed text-[var(--muted)]">
-                Senior at South Forsyth, class of 2027. I build things people can open: a claim checker, a benefits guide, and a camera that reads a basketball game.
+                Incoming computer science major at Georgia Tech.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="#work" className="rounded-full bg-[var(--accent)] px-5 py-3 text-sm font-semibold text-[#1a1408]">
@@ -171,18 +180,18 @@ export function HomeView() {
               </ul>
             </div>
             <div className="justify-self-center">
-              <div className="relative h-72 w-72 sm:h-80 sm:w-80">
-                <div className="absolute -top-3 -right-3 h-full w-full bg-[#d64532]/80" />
+              <div className="relative aspect-[3/4] w-64 sm:w-80">
+                <div className="absolute -top-3 -right-3 h-full w-full bg-[#B3A369]" />
                 <span className="absolute -bottom-3 -left-3 z-10 grid h-12 w-12 place-items-center rounded-full bg-[var(--accent)] text-[#1a1408] shadow-lg">
                   <Plane className="h-7 w-7" />
                 </span>
                 <div className="absolute inset-0 overflow-hidden border-4 border-[#0b1220]">
                   <Image
-                    src="/photos/sudhith-square.jpg"
-                    alt="Sudhith Mannuru"
+                    src="/photos/sudhith-campus.jpg"
+                    alt="Sudhith Mannuru on the Georgia Tech campus"
                     fill
                     priority
-                    className="object-cover object-center"
+                    className="object-cover"
                     sizes="20rem"
                   />
                 </div>
@@ -209,7 +218,7 @@ export function HomeView() {
               ))}
             </div>
             <p className="mt-8 max-w-2xl leading-relaxed text-[var(--muted)]">
-              I started the Machine Learning Club at South Forsyth. DreamHacks, a free hackathon I co-founded, brought 127 students and got a write-up in Forsyth County News.
+              I started the Machine Learning Club at South Forsyth. DreamHacks, a free hackathon I co-founded, brought 127 students and got a write-up in Forsyth County News. The posters below are from ThinkNeuro and the 2024 Georgia Science Fair, with Mukund G.
             </p>
           </div>
         </section>
@@ -260,6 +269,8 @@ export function HomeView() {
           </div>
         </section>
 
+        <TravelGallery />
+
         <section id="contact" className="border-t border-white/10">
           <div className="frame grid gap-10 py-16 md:grid-cols-2">
             <div>
@@ -283,7 +294,7 @@ export function HomeView() {
           <p>© {year} Sudhith Mannuru</p>
           <p className="flex items-center gap-2">
             <Plane className="h-5 w-5 text-[var(--accent)]" />
-            South Forsyth · Class of 2027
+            Georgia Tech · Incoming CS
           </p>
         </div>
       </footer>

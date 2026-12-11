@@ -3,11 +3,10 @@ export const siteConfig = {
   shortName: "SM",
   title: "Sudhith Mannuru",
   description:
-    "Sudhith Mannuru is a senior at South Forsyth High School. He builds machine learning and software projects.",
+    "Sudhith Mannuru is an incoming computer science major at Georgia Tech. He builds machine learning and software projects.",
   url: "https://sudhithmannuru.org",
   locale: "en_US",
-  schoolLine:
-    "South Forsyth High School • Class of 2027 • Intended Computer Science Major",
+  schoolLine: "Georgia Tech • Incoming Computer Science Major",
   email: "sudhithmannuru@gmail.com",
   alsoEmail: "sudhithmannuru@gatech.edu",
   emailIsPlaceholder: false,
@@ -17,11 +16,11 @@ export const siteConfig = {
     "Built for people, not demos.",
     "Machine learning with a spine.",
   ],
-  heroLabel: "South Forsyth · Class of 2027",
-  heroEyebrow: "Student. Builder. Machine Learning Enthusiast.",
+  heroLabel: "Georgia Tech · Incoming CS",
+  heroEyebrow: "Incoming computer science major at Georgia Tech.",
   heroGreeting: "Hey.",
   heroQuote:
-    "I’m Sudhith, a senior at South Forsyth High School. I like figuring out how things work and building things of my own, especially with machine learning and computer vision. Here, you’ll find my projects, places I’ve traveled, and ways to get in touch.",
+    "I’m Sudhith, an incoming computer science major at Georgia Tech. I like figuring out how things work and building things of my own, especially with machine learning and computer vision. Here, you’ll find my projects, places I’ve traveled, and ways to get in touch.",
   heroTicker: "USAII Finalist",
 } as const;
 

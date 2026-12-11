@@ -32,7 +32,7 @@ export function AboutBand() {
               </div>
               <div>
                 <dt className="meta text-[var(--muted)]">Status</dt>
-                <dd className="mt-1 font-bold">Class of 2027</dd>
+                <dd className="mt-1 font-bold">Incoming CS, Georgia Tech</dd>
               </div>
             </dl>
             <Plane className="mt-4 h-12 w-16" />

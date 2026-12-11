@@ -1,6 +1,6 @@
 export const about = {
   kicker: "About me",
-  text: "I’m Sudhith, a high school senior who likes figuring out how things work—and building something with what I learn. A question about how computers learn from mistakes pulled me into machine learning. Since then, I’ve founded my school’s Machine Learning Club, explored computational neuroscience, and built tools to help people check information and find essential resources. I enjoy seeing an idea become something someone can actually use.",
+  text: "I’m Sudhith, an incoming computer science major at Georgia Tech. I like figuring out how things work—and building something with what I learn. A question about how computers learn from mistakes pulled me into machine learning. Since then, I’ve founded my school’s Machine Learning Club, explored computational neuroscience, and built tools to help people check information and find essential resources. I enjoy seeing an idea become something someone can actually use.",
 } as const;
 
 export const projects = [
@@ -132,6 +132,40 @@ export const projects = [
     imageFit: "contain",
     layout: "hackathon",
   },
+  {
+    id: "thinkneuro",
+    name: "ThinkNeuro",
+    kicker: "How drugs reach a circuit",
+    headline: "How do drugs impact neural systems?",
+    description:
+      "A ThinkNeuro poster. We read 100 papers on how drugs affect neural systems and charted the citations in R and Excel.",
+    note: "ThinkNeuro research poster.",
+    tags: ["Research", "Neuroscience"],
+    demo: "/research/thinkneuro.jpg",
+    linkLabel: "View poster",
+    image: "/research/thinkneuro.jpg",
+    imageAlt:
+      "ThinkNeuro research poster titled How do drugs impact neural systems, with Sudhith Mannuru listed among the authors.",
+    imageFit: "contain",
+    layout: "poster",
+  },
+  {
+    id: "georgia-science-fair",
+    name: "Georgia Science Fair",
+    kicker: "A genetics question",
+    headline: "Shared gene functions, traced through schizophrenia phenotypes.",
+    description:
+      "Poster with Mukund G. at the Georgia Science Fair in 2024. We compared mouse phenotype data with human gene associations for schizophrenia, across behavior, neurology, and growth.",
+    note: "Presented at the Georgia Science Fair in 2024.",
+    tags: ["Research", "Genetics"],
+    demo: "/research/georgia-science-fair.jpg",
+    linkLabel: "View poster",
+    image: "/research/georgia-science-fair.jpg",
+    imageAlt:
+      "Research poster titled Exploring Common Functions Associated with Genes: Unrevealing the Genetic Components of Schizophrenia, presented by Sudhith M. and Mukund G.",
+    imageFit: "contain",
+    layout: "poster",
+  },
 ] as const;
 
 export const awards = [
@@ -208,66 +242,75 @@ export const family = {
 
 export const travel = [
   {
-    id: "puerto-rico",
-    place: "Puerto Rico",
-    region: "Old San Juan",
-    caption:
-      "Colonial streets in saturated blue, white ironwork, and a vanishing point that feels like an invitation.",
-    image: "/travel/puerto-rico.jpg",
-    alt: "A narrow sunlit street in Old San Juan lined with blue colonial buildings, white trim, and wrought-iron balconies.",
+    id: "new-york",
+    place: "New York",
+    region: "New York",
+    caption: "Rain on the avenue, and the cabs coming through it.",
+    image: "/travel/nyc-rain.jpg",
+    alt: "A wet Manhattan avenue at a crosswalk, with yellow taxis and headlights reflecting on the pavement.",
   },
   {
-    id: "rome",
-    place: "Rome",
-    region: "Piazza di Spagna",
-    caption:
-      "Looking down the Spanish Steps into a city that still measures time in stone and ochre.",
-    image: "/travel/rome.jpg",
-    alt: "A high view from the Spanish Steps in Rome looking toward Via dei Condotti and the city skyline.",
+    id: "to-new-york",
+    place: "To New York",
+    region: "In the air",
+    caption: "The wing over the clouds, on the way in.",
+    image: "/travel/to-new-york.jpg",
+    alt: "An airplane wing above a cloud deck, with the sun setting in an orange band on the horizon.",
   },
   {
-    id: "banff",
-    place: "Banff",
-    region: "Alberta, Canada",
-    caption:
-      "Alpine light, terraced gardens, and a quiet walk through a landscape that does not hurry.",
-    image: "/travel/banff.jpg",
-    alt: "A sunlit botanical garden in Banff with flower beds, a wooden gazebo, evergreen trees, and a mountain peak.",
+    id: "key-west",
+    place: "Key West",
+    region: "Florida",
+    caption: "Palms along the road, with the ballfield behind the net.",
+    image: "/travel/key-west.jpg",
+    alt: "Palm trees beside a road with yellow markings, and a fenced ballfield under a bright sky.",
   },
   {
-    id: "vellore",
-    place: "Vellore",
-    region: "Tamil Nadu",
-    caption:
-      "A gopuram rising in carved tiers — a reminder that craft and devotion can occupy the same structure.",
-    image: "/travel/vellore.jpg",
-    alt: "A multi-tiered Hindu temple entrance tower with intricate carvings and people gathered at the gateway.",
-  },
-  {
-    id: "bengaluru",
-    place: "Bengaluru",
-    region: "Karnataka",
-    caption:
-      "Color, density, and new towers sharing one sky — a city that builds in layers.",
-    image: "/travel/bengaluru.jpg",
-    alt: "An orange apartment building in Bengaluru with cream neighbors and modern high-rises in the distance.",
+    id: "key-west-beach",
+    place: "Key West Beach",
+    region: "Florida",
+    caption: "White sand and a thin line of surf.",
+    image: "/travel/key-west-beach.jpg",
+    alt: "A white sand beach in Key West, with shallow water on the left and palms along the shore.",
   },
   {
     id: "miami",
     place: "Miami",
     region: "Florida",
-    caption:
-      "Dusk over water, a skyline just coming on, and the feeling of arriving somewhere larger than the day.",
-    image: "/travel/miami.jpg",
-    alt: "A dusk skyline across water with city lights beginning to appear under a cloudy evening sky.",
+    caption: "The skyline coming on across the water.",
+    image: "/travel/miami-dusk.jpg",
+    alt: "Miami towers at dusk across the water, with palms blurred in the foreground.",
   },
   {
-    id: "new-york",
-    place: "New York",
-    region: "United States",
-    caption:
-      "The first time a city introduces itself in letters large enough to stand beside.",
-    image: "/travel/new-york.jpg",
-    alt: "A young visitor and a family member standing in front of a large I Love NY sign in a bright terminal hall.",
+    id: "san-juan",
+    place: "San Juan",
+    region: "Puerto Rico",
+    caption: "Two painted palms framing the water.",
+    image: "/travel/san-juan.jpg",
+    alt: "Two palm trees with painted trunks leaning over a path toward bright blue water.",
+  },
+  {
+    id: "san-francisco",
+    place: "San Francisco",
+    region: "SFO",
+    caption: "The Google campus on a clear afternoon.",
+    image: "/travel/san-francisco.jpg",
+    alt: "The Google building behind a rainbow-colored wall, with a plaza and a parking sign in front.",
+  },
+  {
+    id: "banff",
+    place: "Banff",
+    region: "Alberta",
+    caption: "Glacial water along the rocks.",
+    image: "/travel/banff-shore.jpg",
+    alt: "A turquoise mountain lake in Banff, with a rocky shore and evergreens under a bright sky.",
+  },
+  {
+    id: "banff-lake",
+    place: "Banff",
+    region: "Alberta",
+    caption: "Canoes waiting on the lake, mountains behind them.",
+    image: "/travel/banff-lake.jpg",
+    alt: "Clear turquoise water in Banff with red canoes pulled up and steep peaks across the lake.",
   },
 ] as const;
